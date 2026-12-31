@@ -1,0 +1,20 @@
+{
+  "appTitle": "Foster & Adopt",
+  "addAnnouncement": "Add Announcement",
+  "tabAdoption": "Adoption",
+  "tabUrgency": "Urgent",
+  "tabLost": "Lost & Found",
+  "loginRequired": "Login Required",
+  "loginMessage": "You must be logged in to post an announcement.",
+  "cancel": "Cancel",
+  "login": "Login",
+  "myAnimals": "My Listings",
+  "favorites": "Favorites",
+  "profile": "Profile",
+  "searchHint": "Search for a pet...",
+  "city": "City",
+  "animalType": "Animal Type",
+  "statusPending": "Pending",
+  "statusApproved": "Approved",
+  "statusRejected": "Rejected"
+}

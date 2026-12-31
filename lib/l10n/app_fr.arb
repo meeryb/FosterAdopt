@@ -1,0 +1,20 @@
+{
+  "appTitle": "Foster & Adopt",
+  "addAnnouncement": "Ajouter une annonce",
+  "tabAdoption": "Adoption",
+  "tabUrgency": "Urgence",
+  "tabLost": "Perdu/Trouvé",
+  "loginRequired": "Connexion requise",
+  "loginMessage": "Vous devez être connecté pour publier une annonce.",
+  "cancel": "Annuler",
+  "login": "Se connecter",
+  "myAnimals": "Mes Annonces",
+  "favorites": "Favoris",
+  "profile": "Profil",
+  "searchHint": "Chercher un animal...",
+  "city": "Ville",
+  "animalType": "Type d'animal",
+  "statusPending": "En attente",
+  "statusApproved": "Approuvée",
+  "statusRejected": "Rejetée"
+}

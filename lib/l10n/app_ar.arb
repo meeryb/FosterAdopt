@@ -1,0 +1,20 @@
+{
+  "appTitle": "Foster & Adopt",
+  "addAnnouncement": "إضافة إعلان",
+  "tabAdoption": "تبني",
+  "tabUrgency": "حالات عاجلة",
+  "tabLost": "مفقودات",
+  "loginRequired": "تسجيل الدخول مطلوب",
+  "loginMessage": "يجب عليك تسجيل الدخول لتتمكن من نشر إعلانك.",
+  "cancel": "إلغاء",
+  "login": "تسجيل الدخول",
+  "myAnimals": "إعلاناتي",
+  "favorites": "المفضلة",
+  "profile": "الملف الشخصي",
+  "searchHint": "بحث عن حيوان...",
+  "city": "المدينة",
+  "animalType": "نوع الحيوان",
+  "statusPending": "قيد الانتظار",
+  "statusApproved": "تمت الموافقة",
+  "statusRejected": "مرفوض"
+}
